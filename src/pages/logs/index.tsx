@@ -9,8 +9,10 @@ import LogsRow from '../../components/ui-base/table/rows/logs-table-row';
 import { useDebounce } from '../../hooks/use-debounce';
 import { useGetLogsList } from '../../services/logs-service';
 import LoadingFallback from '../../components/ui-base/loading-fallback';
+import { usePageTitle } from '../../hooks/use-page-title';
 
 function LogsPage() {
+    usePageTitle('Logs');
     const [numberOfItem, setNumberOfItem] = useState<number>(20);
     const [textSearch, setTextSearch] = useState<string>('');
     const [page, setPage] = useState<number>(1);

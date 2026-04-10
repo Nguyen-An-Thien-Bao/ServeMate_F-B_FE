@@ -16,7 +16,7 @@ import { useDeleteUser, useGetUserList } from '../../services/users-service';
 import UserRow from '../../components/ui-base/table/rows/users-table-row';
 
 function UserPage() {
-    usePageTitle('Tables');
+    usePageTitle('User');
     const [numberOfItem, setNumberOfItem] = useState<number>(20);
     const [textSearch, setTextSearch] = useState<string>('');
     const textSearchDebounce = useDebounce(textSearch, 400);

@@ -9,7 +9,7 @@ import { usePageTitle } from '../hooks/use-page-title';
 import { useRegister } from '../services/users-service';
 
 function RegisterPage() {
-    usePageTitle('REGISTER');
+    usePageTitle('Register');
     const navigate = useNavigate();
     const dispatch = useAppDispatch();
     const [userName, setUserName] = useState<string>('');

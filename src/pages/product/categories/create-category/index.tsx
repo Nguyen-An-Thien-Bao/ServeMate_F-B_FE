@@ -8,8 +8,11 @@ import { useGetCategoryById, useUpdateCategory, usePostNewCategory } from '../..
 import { formatDateTime } from '../../../../utils/timeConvert';
 import { useSelector } from 'react-redux';
 import type { RootState } from '../../../../redux/store';
+import { usePageTitle } from '../../../../hooks/use-page-title';
 
 function CreateEditCategory() {
+    usePageTitle('Create Category');
+
     const navigate = useNavigate();
     const { id } = useParams();
     const { showError, showSuccess } = useAlert();

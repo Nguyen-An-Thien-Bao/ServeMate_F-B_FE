@@ -12,8 +12,11 @@ import { useSelector } from 'react-redux';
 import type { RootState } from '../../../../redux/store';
 import FileInput from '../../../../components/ui-base/file-input';
 import { CustomDropdown } from '../../../../components/ui-base/dropdown/base-dropdown';
+import { usePageTitle } from '../../../../hooks/use-page-title';
 
 function CreateEditMenuItem() {
+    usePageTitle('Create Menu Item');
+
     const navigate = useNavigate();
     const { id } = useParams();
     const { showError, showSuccess } = useAlert();

@@ -9,8 +9,11 @@ import { useDebounce } from '../../hooks/use-debounce';
 import { useGetPaymentList } from '../../services/payments-service';
 import LoadingFallback from '../../components/ui-base/loading-fallback';
 import PaymentsRow from '../../components/ui-base/table/rows/payments-table-row';
+import { usePageTitle } from '../../hooks/use-page-title';
 
 function PaymentPage() {
+    usePageTitle('Payment');
+
     const [numberOfItem, setNumberOfItem] = useState<number>(20);
     const [textSearch, setTextSearch] = useState<string>('');
     const [page, setPage] = useState<number>(1);

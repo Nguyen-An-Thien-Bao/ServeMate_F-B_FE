@@ -20,7 +20,7 @@ import type { RootState } from '../../../redux/store';
 import { useCategories } from '../../../services/categories-service';
 
 function MenuItemPage() {
-    usePageTitle('Categories');
+    usePageTitle('Menu');
     const [numberOfItem, setNumberOfItem] = useState<number>(20);
     const [textSearch, setTextSearch] = useState<string>('');
     // const [temperature, setTemperature] = useState<string | undefined>();

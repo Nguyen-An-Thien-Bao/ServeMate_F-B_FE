@@ -9,8 +9,11 @@ import { useGetCategoryWithMenuItem } from '../../../../services/categories-serv
 import { useGetTable } from '../../../../services/tables-service';
 import { CustomDropdown } from '../../../../components/ui-base/dropdown/base-dropdown';
 import { ROUTE_PATHS } from '../../../../routes/route-path';
+import { usePageTitle } from '../../../../hooks/use-page-title';
 
 const PublicOrderPage = () => {
+    usePageTitle('Create Order');
+
     const navigate = useNavigate();
     const { showError, showSuccess } = useAlert();
     const { mutate: postNewOrder } = usePostNewOrder();

@@ -9,8 +9,11 @@ import { useGetTableById, usePostNewTable, useUpdateTable } from '../../../servi
 import CheckBox from '../../../components/ui-base/checkBox';
 import { useSelector } from 'react-redux';
 import type { RootState } from '../../../redux/store';
+import { usePageTitle } from '../../../hooks/use-page-title';
 
 function CreateEditTable() {
+    usePageTitle('Create Table');
+
     const navigate = useNavigate();
     const { id } = useParams();
     const { showError, showSuccess } = useAlert();
