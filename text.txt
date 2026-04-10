@@ -1,0 +1,42 @@
+
+Tạo new Order, => response:
+{
+    "id": 3, // order_id
+    "table": "8bda44c1-29e6-49cd-9778-62f751c42190",
+    "status": "pending",
+    "payment_status": "paid",
+    "total_price": "5000.00",
+    "items": [
+        {
+            "id": 4,
+            "menu_item": 1,
+            "quantity": 1,
+            "price": "2000.00",
+            "status": "pending",
+            "chef": null
+        },
+        {
+            "id": 5,
+            "menu_item": 3,
+            "quantity": 1,
+            "price": "3000.00",
+            "status": "pending",
+            "chef": null
+        }
+    ],
+    "created_at": "2026-03-29T14:50:30.619076Z"
+}
+
+ sau đó, cầm OrderId đó, post vào http://127.0.0.1:8000/api/payments/, sau đó, cầy key bỏ vào JSON mẫu này (id) {
+  "type": "payment_intent.succeeded",
+  "data": {
+    "object": {
+      "id": "pi_3TGKvFCrYy5w1utE0BfGA7ey",
+      "metadata": {
+        "order_id": "3"
+      },
+      "amount": 500000,
+      "currency": "usd"
+    }
+  }
+}

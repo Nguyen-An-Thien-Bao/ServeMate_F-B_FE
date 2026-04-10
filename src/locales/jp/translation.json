@@ -1,0 +1,174 @@
+{
+  "common": {
+    "appTitle": "自販機",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "add": "追加",
+    "search": "検索",
+    "close": "閉じる",
+    "apply": "適用",
+    "confirm": "確認",
+    "yes": "はい",
+    "no": "いいえ",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "info": "情報",
+    "status": {
+      "draft": "下書き",
+      "ready": "準備完了",
+      "publish": "公開",
+      "inUse": "使用中"
+    },
+    "actions": {
+      "confirm": "確認",
+      "edit": "編集",
+      "duplicate": "複製",
+      "delete": "削除",
+      "assignment": "割り当て"
+    }
+  },
+  "pages": {
+    "login": {
+      "title": "ログイン",
+      "description": "自販機サービスにアクセスするためにサインインしてください"
+    },
+    "accessDenied": {
+      "title": "アクセス拒否",
+      "description": "このページにアクセスする権限がありません"
+    },
+    "product": {
+      "title": "商品管理",
+      "description": "自販機システム内のすべての商品を管理および表示"
+    },
+    "device": {
+      "title": "デバイス管理",
+      "description": "自販機デバイスを管理および監視"
+    },
+    "model": {
+      "title": "モデル管理",
+      "description": "商品モデルと設定を管理"
+    },
+    "layout": {
+      "title": "レイアウト管理",
+      "description": "自販機のレイアウトを作成および管理",
+      "create": {
+        "title": "レイアウト作成",
+        "description": "新しい自販機レイアウトを作成"
+      },
+      "edit": {
+        "title": "レイアウト編集",
+        "description": "既存の自販機レイアウトを編集"
+      },
+      "createLayout": "レイアウト作成",
+      "layoutStatus": "ステータス",
+      "model": "モデル",
+      "total": "合計",
+      "back": "戻る",
+      "next": "次へ",
+      "saveAsDraft": "下書きとして保存",
+      "layoutName": "レイアウト名",
+      "startDate": "開始日",
+      "selectModel": "モデルを選択",
+      "product": "商品",
+      "steps": {
+        "step1": {
+          "title": "ステップ1",
+          "label": "商品設定"
+        },
+        "step2": {
+          "title": "ステップ2",
+          "label": "レイアウト設定",
+          "layout": "レイアウト",
+          "theme": "テーマ",
+          "displayAspectRatio": "表示アスペクト比",
+          "selectTheme": "テーマを選択",
+          "selectAspectRatio": "アスペクト比を選択",
+          "modelMapping": "モデルマッピング",
+          "totalOrder": "注文合計",
+          "yourFunds": "残高",
+          "payment": "支払い",
+          "productInformation": "商品情報"
+        },
+        "step3": {
+          "title": "ステップ3",
+          "label": "プレビューと保存",
+          "totalOrder": "注文合計",
+          "yourFunds": "残高",
+          "payment": "支払い"
+        }
+      },
+      "table": {
+        "no": "番号",
+        "layoutName": "レイアウト名",
+        "modelName": "モデル名",
+        "productUsing": "使用商品",
+        "appliedDevice": "適用デバイス",
+        "status": "ステータス",
+        "startDate": "開始日",
+        "assignment": "割り当て",
+        "action": "アクション"
+      },
+      "assignment": {
+        "table": {
+          "no": "番号",
+          "device": "デバイス",
+          "layoutName": "レイアウト名",
+          "modelName": "モデル名",
+          "area": "エリア",
+          "layoutChange": "レイアウト変更",
+          "select": "選択"
+        }
+      }
+    },
+    "logs": {
+      "title": "ログ管理",
+      "description": "システムログとアクティビティを表示および管理"
+    },
+    "label": {
+      "title": "ラベル管理",
+      "description": "ラベルと設定を管理",
+      "addNew": "新しいラベルを追加",
+      "selectLabel": "ラベルを選択",
+      "deleteConfirm": "このラベルを削除してもよろしいですか？",
+      "labelName": "ラベル名",
+      "thumbnail": "サムネイル",
+      "createBy": "作成者",
+      "createDate": "作成日"
+    }
+  },
+  "product": {
+    "enabled": "有効",
+    "disabled": "無効",
+    "label": "ラベル",
+    "new": "新着",
+    "soldOut": "売り切れ",
+    "hot": "人気",
+    "dragDropHere": "ここにドラッグ&ドロップ",
+    "addToCart": "カートに追加",
+    "productType": "商品タイプ",
+    "glassBottle": "ガラス瓶",
+    "plasticBottle": "プラスチック瓶",
+    "other": "その他",
+    "capacity": "容量",
+    "noProduct": "商品なし",
+    "name": "名前",
+    "shape": "形状",
+    "temperature": "温度",
+    "priceDefault": "デフォルト価格",
+    "state": "状態",
+    "enable": "有効",
+    "disable": "無効",
+    "selectLabel": "ラベルを選択"
+  },
+  "form": {
+    "placeholder": "プレースホルダー",
+    "required": "このフィールドは必須です",
+    "invalid": "無効な値",
+    "selectOption": "オプションを選択"
+  }
+}
+

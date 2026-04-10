@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+@import 'tailwindcss';
+
+/* poppins - latin */
+/* poppins-200 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 200;
+    src: url('/fonts/poppins-v24-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-300 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 300;
+    src: url('/fonts/poppins-v24-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/poppins-v24-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-italic - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: italic;
+    font-weight: 400;
+    src: url('/fonts/poppins-v24-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-500 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    src: url('/fonts/poppins-v24-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-600 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    src: url('/fonts/poppins-v24-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-700 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    src: url('/fonts/poppins-v24-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-800 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 800;
+    src: url('/fonts/poppins-v24-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-900 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 900;
+    src: url('/fonts/poppins-v24-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* poppins - latin */
+
+/*  noto-sans-jp */
+/* noto-sans-jp-100 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 100;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-200 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 200;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-300 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 300;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-regular - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-500 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 500;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-600 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 600;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-700 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 700;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-800 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 800;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* noto-sans-jp-900 - japanese_latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 900;
+    src: url('/fonts/noto-sans-jp-v55-japanese_latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/*  noto-sans-jp */
+
+@theme {
+    /* Root */
+    /* --------------------- Font Family --------------------- */
+    --font-poppins: 'Poppins', sans-serif;
+    --font-notosanjp: 'Noto Sans JP', sans-serif;
+
+    /* --------------------- Accent --------------------- */
+    --color-accent-red: #d45151;
+    --color-accent-green: #5cd354;
+    --color-accent-orange: #e18b30;
+    --color-accent-yellow: #ceb118;
+    --color-accent-purple: #6e6dbd;
+    --color-accent-pink: #c0489e;
+    --color-accent-blue: #0c8ce9;
+
+    /* ---------------------- Main ---------------------- */
+    --color-main-1: #80af33;
+    --color-main-2: #93c43e;
+    --color-main-3: #b9db7b;
+    --color-main-4: #d6eaac;
+    --color-main-5: #e9f4d3;
+    --color-main-6: #f6faeb;
+
+    /* ---------------------- Gray ---------------------- */
+    --color-gray-1: #6d6e6e;
+    --color-gray-2: #888987;
+    --color-gray-3: #b0b1af;
+    --color-gray-4: #d0d1d0;
+    --color-gray-5: #e6e7e6;
+
+    /* ------------------- Text / Black ------------------ */
+    --color-text-black-high: #000000;
+    --color-text-black-medium: rgba(0, 0, 0, 0.8);
+    --color-text-black-low: rgba(0, 0, 0, 0.3);
+
+    /* ------------------- Text / White ------------------ */
+    --color-text-white-high: #ffffff;
+    --color-text-white-medium: rgba(255, 255, 255, 0.68);
+    --color-text-white-low: rgba(255, 255, 255, 0.36);
+
+    /* -------------------- Background -------------------- */
+    --color-bg-black: #161717;
+    --color-bg-white: #ffffff;
+    --color-bg-white-var: #f4f4f4;
+
+    /* ------------------ Stroke / Brand ------------------ */
+    --color-stroke-brand-primary: #80af33;
+    --color-stroke-brand-secondary: #b9db7b;
+
+    /* ------------------- Stroke / Gray ------------------ */
+    --color-stroke-gray-primary: #252527;
+    --color-stroke-gray-secondary: #3b3b3d;
+    --color-stroke-gray-tertiary: #6e6e71;
+    --color-stroke-gray-quaternary: #cacace;
+
+    /* ------------------------- Fills ------------------------- */
+    --color-fill-primary: rgba(29, 31, 30, 0.08);
+    --color-fill-secondary: rgba(29, 31, 30, 0.12);
+    --color-fill-tertiary: rgba(29, 31, 30, 0.16);
+    --color-fill-quaternary: rgba(29, 31, 30, 0.2);
+    --color-fill-white: #ffffff;
+    --color-fill-black: #161717;
+
+    /* --------------------- Fills Vibrant --------------------- */
+    --color-fill-vibrant-primary: #ecedeb;
+    --color-fill-vibrant-secondary: #dedfdc;
+    --color-fill-vibrant-tertiary: #d7d8d4;
+    --color-fill-vibrant-quaternary: #c8c9c7;
+
+    /* ---------------------- Fills Black ---------------------- */
+    --color-fill-black-primary: rgba(118, 118, 128, 0.18);
+    --color-fill-black-secondary: rgba(118, 118, 128, 0.24);
+    --color-fill-black-tertiary: rgba(118, 118, 128, 0.32);
+    --color-fill-black-quaternary: rgba(118, 118, 128, 0.36);
+
+    /* ------------------------ Gradients ----------------------- */
+    --color-gd-blue: #c3e6ff;
+    --color-gd-red: #ffc5c5;
+    --color-gd-brand: #ddf247;
+
+    /* ------------------------ Shadows ----------------------- */
+    --shadow-slot-hover: 0px 1px 3px rgba(0, 0, 0, 0.3), 0px 4px 8px 3px rgba(0, 0, 0, 0.15);
+    --shadow-slot-active: 0px 1px 2px rgba(0, 0, 0, 0.25), 0px 2px 4px 2px rgba(0, 0, 0, 0.12);
+
+    /* ------------------------ Radius Size ----------------------- */
+    --radius-s: 8px;
+    --radius-m: 12px;
+    --radius-l: 16px;
+    /* Root */
+}
+
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        border: 0 solid;
+    }
+
+    body {
+        /* font-family: "Noto Sans JP", sans-serif, system-ui !important; */
+        font-family: 'Poppins', sans-serif, system-ui !important;
+        margin: 0;
+        padding: 0 !important;
+    }
+}
+
+@layer components {
+    .typo-h1 {
+        font-size: 38px;
+        line-height: 46px;
+        letter-spacing: 2px;
+        font-weight: 500;
+    }
+    .typo-h2 {
+        font-size: 32px;
+        line-height: 38px;
+        letter-spacing: 1px;
+        font-weight: 500;
+    }
+    .typo-h3 {
+        font-size: 26px;
+        line-height: 32px;
+        letter-spacing: 1px;
+        font-weight: 500;
+    }
+
+    .typo-body-large {
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 400;
+    }
+    .typo-body-medium {
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+    }
+    .typo-body-small {
+        font-size: 12px;
+        line-height: 16px;
+        font-weight: 400;
+    }
+    .typo-body-xs {
+        font-size: 10px;
+        line-height: 14px;
+        letter-spacing: 1.2%;
+        font-weight: 600;
+    }
+
+    .typo-body-large-emphasized {
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+    }
+    .typo-body-medium-emphasized {
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 600;
+    }
+    .typo-body-small-emphasized {
+        font-size: 12px;
+        line-height: 16px;
+        font-weight: 600;
+    }
+    .typo-body-xs-emphasized {
+        font-size: 10px;
+        line-height: 14px;
+        letter-spacing: 1.2%;
+        font-weight: 600;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.animate-slideUp {
+    animation: slideUp 0.3s ease-out;
+}
