@@ -20,7 +20,6 @@ function OrderItemListPage() {
     const [numberOfItem, setNumberOfItem] = useState<number>(20);
     const [textSearch, setTextSearch] = useState<string>('');
     const textSearchDebounce = useDebounce(textSearch, 400);
-    // const [temperature, setTemperature] = useState<string | undefined>();
     const [page, setPage] = useState<number>(1);
     const finalPage = textSearchDebounce ? 1 : page;
     const { data, isLoading } = useGetOrderItemList(finalPage, numberOfItem, textSearchDebounce);

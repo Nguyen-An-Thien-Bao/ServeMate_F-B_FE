@@ -11,54 +11,59 @@ export interface PageMetadata {
 /**
  * Base application title
  */
-export const APP_TITLE = "ServeMate";
+export const APP_TITLE = 'ServeMate';
 
 /**
  * Page metadata mapping
  */
 export const PAGE_METADATA: Record<string, PageMetadata> = {
-    // Authentication pages
+    // Authentication & User
     LOGIN: {
-        title: "Login",
-        description: "Sign in to access ServeMate service",
+        title: 'Login',
+        description: 'Sign in to access ServeMate system',
     },
-    ACCESS_DENIED: {
-        title: "Access Denied",
-        description: "You don't have permission to access this page",
+    USER: {
+        title: 'User Management',
+        description: 'Manage system users, roles, and permissions',
     },
 
-    // Management pages
-    PRODUCT: {
-        title: "Product Management",
-        description: "Manage and view all products in the ServeMate system",
+    // Core restaurant domain
+    CATEGORY: {
+        title: 'Category Management',
+        description: 'Manage menu categories',
     },
-    DEVICE: {
-        title: "Device Management",
-        description: "Manage and monitor ServeMate devices",
+    MENU_ITEM: {
+        title: 'Menu Item Management',
+        description: 'Manage menu items and pricing',
     },
-    MODEL: {
-        title: "Model Management",
-        description: "Manage product models and configurations",
+    TABLE: {
+        title: 'Table Management',
+        description: 'Manage restaurant tables and seating',
     },
-    LAYOUT: {
-        title: "Layout Management",
-        description: "Create and manage ServeMate layouts",
+
+    // Orders & Payments
+    ORDER: {
+        title: 'Order Management',
+        description: 'View and manage customer orders',
     },
-    LAYOUT_CREATE: {
-        title: "Create Layout",
-        description: "Create a new ServeMate layout",
+    ORDER_ITEM: {
+        title: 'Order Details',
+        description: 'View items inside each order',
     },
-    LAYOUT_EDIT: {
-        title: "Edit Layout",
-        description: "Edit existing ServeMate layout",
+    PAYMENT: {
+        title: 'Payment Management',
+        description: 'Track and manage payment transactions',
     },
+
+    // System
     LOGS: {
-        title: "Logs Management",
-        description: "View and manage system logs and activities",
+        title: 'System Logs',
+        description: 'View system activities and audit logs',
     },
-    LABEL: {
-        title: "Label Management",
-        description: "Manage labels and configurations",
+
+    ACCESS_DENIED: {
+        title: 'Access Denied',
+        description: "You don't have permission to access this page",
     },
 } as const;
 
@@ -66,6 +71,5 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
  * Helper function to get page metadata by key
  */
 export const getPageMetadata = (key: keyof typeof PAGE_METADATA): PageMetadata => {
-    return PAGE_METADATA[key] || { title: APP_TITLE, description: "" };
+    return PAGE_METADATA[key] || { title: APP_TITLE, description: '' };
 };
-

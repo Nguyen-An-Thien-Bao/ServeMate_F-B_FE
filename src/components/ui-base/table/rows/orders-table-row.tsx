@@ -1,10 +1,8 @@
 import TableCell from '../row-items/table-cell';
-import { CheckCircle, Pencil, Copy, Trash2, ClipboardList, HandCoins } from 'lucide-react';
+import { ClipboardList, HandCoins } from 'lucide-react';
 import { useState } from 'react';
 import CustomModal from '../../modal';
-import { ChipTag } from '../row-items/chip/chip-tag';
 import { formatDateTime } from '../../../../utils/timeConvert';
-import MenuItemImageModal from '../../modal/menuItem-image-modal';
 import OrderListItemModal from '../../modal/orders-listItem-modal';
 
 export interface Order {

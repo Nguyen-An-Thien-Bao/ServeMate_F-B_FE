@@ -4,7 +4,7 @@ import Cookies from 'js-cookie';
 import type { MenuItem } from '../../layouts/components/shared/menu-items';
 
 export interface User {
-    id(menuItems: MenuItem[], role: string, id: any): import("../../layouts/components/shared/menu-items").MenuItem[];
+    id(menuItems: MenuItem[], role: string, id: any): import('../../layouts/components/shared/menu-items').MenuItem[];
     email: string;
     userId: string;
     sessionId: string;
@@ -55,6 +55,7 @@ const decodeToken = (token: string): User | null => {
         // Kiểm tra hết hạn: exp * 1000 so với thời gian hiện tại
         if (!payload.exp || payload.exp * 1000 < Date.now()) return null;
         return {
+            id: payload.id,
             email: payload.email ?? '',
             userId: payload.user_id ?? '',
             sessionId: payload.sessionId ?? '',

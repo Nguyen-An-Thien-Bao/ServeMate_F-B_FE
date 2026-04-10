@@ -1,25 +1,24 @@
 import axios, { type AxiosInstance, type AxiosError, type InternalAxiosRequestConfig } from 'axios';
-import { appEnv } from '../configs/app-env';
 import { store } from '../redux/store';
 import { logout, refreshAccessToken } from '../redux/slices/auth-slice';
 import { ROUTE_PATHS } from '../routes/route-path';
 
 export const apiClient: AxiosInstance = axios.create({
-    baseURL: appEnv.baseUrl || `${import.meta.env.VITE_BASE_BE_URL}api`,
+    baseURL: `${import.meta.env.VITE_BASE_BE_URL}api`,
     timeout: 30000,
     headers: { 'Content-Type': 'application/json' },
     withCredentials: true,
 });
 
 export const publicClient: AxiosInstance = axios.create({
-    baseURL: appEnv.baseUrl || `${import.meta.env.VITE_BASE_BE_URL}`,
+    baseURL: `${import.meta.env.VITE_BASE_BE_URL}`,
     timeout: 30000,
     headers: { 'Content-Type': 'application/json' },
     withCredentials: true,
 });
 
 const refreshClient = axios.create({
-    baseURL: appEnv.baseUrl || `${import.meta.env.VITE_BASE_BE_URL}api`,
+    baseURL: `${import.meta.env.VITE_BASE_BE_URL}api`,
     timeout: 30000,
 });
 

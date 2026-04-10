@@ -1,6 +1,5 @@
 import TableCell from '../row-items/table-cell';
 import { Pencil, Trash2 } from 'lucide-react';
-import { ChipTag } from '../row-items/chip/chip-tag';
 import { formatDateTime } from '../../../../utils/timeConvert';
 import type { MenuItem, Chef } from './orders-table-row';
 

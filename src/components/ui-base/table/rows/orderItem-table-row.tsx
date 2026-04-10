@@ -1,10 +1,7 @@
 import TableCell from '../row-items/table-cell';
-import { CheckCircle, Pencil, Copy, Trash2, CircleCheck } from 'lucide-react';
+import { Pencil, Trash2 } from 'lucide-react';
 import { useState } from 'react';
-import CustomModal from '../../modal';
-import { ChipTag } from '../row-items/chip/chip-tag';
 import { formatDateTime } from '../../../../utils/timeConvert';
-import OrderListItemModal from '../../modal/orders-listItem-modal';
 import type { Item } from './orders-table-row';
 import { useSelector } from 'react-redux';
 import type { RootState } from '../../../../redux/store';

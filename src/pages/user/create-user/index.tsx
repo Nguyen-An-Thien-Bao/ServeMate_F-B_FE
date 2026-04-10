@@ -5,7 +5,6 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { ROUTE_PATHS } from '../../../routes/route-path';
 import { useAlert } from '../../../contexts/alert-context';
 import { formatDateTime } from '../../../utils/timeConvert';
-import CheckBox from '../../../components/ui-base/checkBox';
 import { usePostNewUser, useUpdateUser, useGetUserById, useGetUserList } from '../../../services/users-service';
 import { CustomDropdown } from '../../../components/ui-base/dropdown/base-dropdown';
 import { useSelector } from 'react-redux';

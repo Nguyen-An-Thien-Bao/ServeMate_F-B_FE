@@ -1,6 +1,5 @@
 import { formatDateTime } from '../../../../utils/timeConvert';
 import TableCell from '../row-items/table-cell';
-import { Pencil, Trash2 } from 'lucide-react';
 import type { Table } from './orders-table-row';
 
 export interface PaymentsProps {

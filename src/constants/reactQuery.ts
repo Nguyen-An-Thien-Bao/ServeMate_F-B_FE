@@ -21,19 +21,6 @@ export const QUERY_KEYS = {
         ME: ['auth', 'me'] as const,
     },
 
-    // PRODUCT: {
-    //     LIST: (params: any) => ['products', params],
-    //     MENU_ITEMS: (params: any) => ['menu-items', params],
-    //     CATEGORIES: (params: any) => ['categories', params],
-    //     CATEGORY_MENUITEM: (params: any) => ['category-menuItem', params],
-    //     TABLES: (params: any) => ['tables', params],
-    //     LOGS: (params: any) => ['logs', params],
-    //     PAYMENTS: (params: any) => ['payments', params],
-    //     ORDERS: (params: any) => ['orders', params],
-    //     ORDER_ITEMS: (params: any) => ['order-items', params],
-    //     USERS: (params: any) => ['users', params],
-    // },
-    // PRODUCTS: (tenantId: string, params: any) => ['products', tenantId, params],
     MENU_ITEMS: (tenantId: string, params: any) => ['menu-items', tenantId, params],
     MENU_ITEM_DETAIL: (tenantId: string, id: string) => ['menu-item', tenantId, id],
 

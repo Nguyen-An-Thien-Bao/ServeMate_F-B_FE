@@ -5,12 +5,7 @@ import { tablesTableHeader } from '../../components/ui-base/table/table-header-c
 import { PAGINATION_OPTIONS } from '../../constants';
 import Table from '../../components/ui-base/table/table';
 import Pagination from '../../components/ui-base/pagination/pagination';
-import SearchCheckBoxDropdown from '../../components/ui-base/dropdown/search-checkbox-dropdown';
-// import SingleDropdown from "../../components/ui-base/dropdown/single-dropdown";
-// import SearchListDropdown from "../../components/ui-base/dropdown/search-list-dropdown";
 import { usePageTitle } from '../../hooks/use-page-title';
-
-// Mock-data
 import BaseButton from '../../components/ui-base/base-button';
 import { ROUTE_PATHS } from '../../routes/route-path';
 import { useNavigate } from 'react-router-dom';
@@ -75,36 +70,7 @@ function TablePage() {
                     />
 
                     <div className="grid grid-cols-2 gap-2 lg:flex lg:items-center lg:gap-x-3 w-full lg:w-auto">
-                        {/* <SingleDropdown placeholder="Status" width={87} options={DEVICE_STATUS} value={statusValue} setValue={setStatusValue}/> */}
-
-                        {/* <SearchListDropdown placeholder="Layout" width={89} options={[
-                  "Layout 0001", "Layout 0002", "Layout 0003", "Layout 0005",
-                  "Layout 0007", "Layout 0009", "Layout 0010", "Layout 0011"
-              ]}/>
-
-              <SearchListDropdown placeholder="Model" width={85} options={[
-                  "Model-A001", "Model-A002", "Model-A002", "Model-B002",
-                  "Model-C001", "	Model-D001", "	Model-D002", "	Model-D003"
-              ]}/> */}
-
-                        <SearchCheckBoxDropdown
-                            placeholder="Area"
-                            width={77}
-                            options={[
-                                'Kyoto',
-                                'Iwate',
-                                'Fukushima',
-                                'Nagano',
-                                'Hokkaido',
-                                'Tokyo',
-                                'Kanto',
-                                'Kansai',
-                                'Shikoku',
-                                'Okinawa',
-                            ]}
-                        />
-
-                        {/* <SingleDropdown placeholder="Confirm" width={97} options={DEVICE_CONFIRM}  value={confirm} setValue={setConfirm}/> */}
+                        {/* <SearchCheckBoxDropdown placeholder="Area" width={77} options={[]} /> */}
                     </div>
                 </div>
 

@@ -3,7 +3,6 @@ export const ROUTE_PATHS = {
     REGISTER: '/register',
 
     ACCESS_DENIED: '/access-denied',
-    // Redirect root "/" → "/product"
     ROOT_REDIRECT: '/',
 
     TABLE: '/tables',

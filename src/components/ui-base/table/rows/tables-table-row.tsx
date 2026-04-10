@@ -1,13 +1,11 @@
 import TableCell from '../row-items/table-cell';
-import { Pencil, Trash2, UtensilsCrossed, Download, Image } from 'lucide-react';
+import { Pencil, Trash2, UtensilsCrossed, Download } from 'lucide-react';
 import { useState, useRef } from 'react';
-import { ChipTag } from '../row-items/chip/chip-tag';
 import { formatDateTime } from '../../../../utils/timeConvert';
 import QRCode from 'react-qr-code';
 import { handleExport } from '../../../../utils/exportPDF';
 import CustomModal from '../../modal';
 import TableQRModal from '../../modal/table-qr-modal';
-import { ROUTE_PATHS } from '../../../../routes/route-path';
 
 interface TableRowProps {
     data: {

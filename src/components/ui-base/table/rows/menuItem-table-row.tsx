@@ -1,8 +1,7 @@
 import TableCell from '../row-items/table-cell';
-import { CheckCircle, Pencil, Copy, Trash2, Image } from 'lucide-react';
+import {  Pencil, Trash2, Image } from 'lucide-react';
 import { useState } from 'react';
 import CustomModal from '../../modal';
-import { ChipTag } from '../row-items/chip/chip-tag';
 import { formatDateTime } from '../../../../utils/timeConvert';
 import MenuItemImageModal from '../../modal/menuItem-image-modal';
 

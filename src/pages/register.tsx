@@ -4,12 +4,8 @@ import { BaseTextField as Input } from '../components/ui-base/base-input';
 import BaseButton from '../components/ui-base/base-button';
 import { ExternalLink } from 'lucide-react';
 import { useAppDispatch } from '../hooks/redux-hooks';
-// import { login } from "../redux/slices/auth-slice"
 import { ROUTE_PATHS } from '../routes/route-path';
 import { usePageTitle } from '../hooks/use-page-title';
-import { loginApi } from '../services/auth-service';
-// import { getPermissonsApi } from "../services/permisson-service"
-import { login } from '../redux/slices/auth-slice';
 import { useRegister } from '../services/users-service';
 
 function RegisterPage() {
@@ -21,7 +17,6 @@ function RegisterPage() {
     const [password, setPassword] = useState<string>('');
     const [showPassword, setShowPassword] = useState<boolean>(false);
     const [error, setError] = useState<boolean>(false);
-    // const [errorMessage, setErrorMessage] = useState<string>('');
     const [isLoading, setIsLoading] = useState<boolean>(false);
     const { mutate: createUser, isPending: isCreating } = useRegister();
 

@@ -1,9 +1,8 @@
 import { useState, useMemo } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { Search, ShoppingBag, Plus, Minus, Star, Clock, MapPin, LayoutGrid, X, ChevronRight } from 'lucide-react';
+import { Search, ShoppingBag, Plus, Minus, MapPin, LayoutGrid, X, ChevronRight } from 'lucide-react';
 import { useMarkOrderPaid, usePostNewOrder } from '../services/orders-service';
 import { useAlert } from '../contexts/alert-context';
-import { ROUTE_PATHS } from '../routes/route-path';
 import { usePublicMenu } from '../services/public-category-menu-service';
 import type { MenuItem } from '../components/ui-base/table/rows/orders-table-row';
 import PaymentCardForm from '../components/payment-card';

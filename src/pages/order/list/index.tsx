@@ -4,17 +4,13 @@ import { CustomSearchInput } from '../../../components/ui-base/base-search-input
 import Table from '../../../components/ui-base/table/table';
 import { orderListTableHeader } from '../../../components/ui-base/table/table-header-config';
 import Pagination from '../../../components/ui-base/pagination/pagination';
-import CheckboxDropdown from '../../../components/ui-base/dropdown/checkbox-dropdown';
-import SingleDropdown from '../../../components/ui-base/dropdown/single-dropdown';
-import { SHAPE_OPTIONS, TEMPERATURE_OPTIONS, PAGINATION_OPTIONS } from '../../../constants';
+import { PAGINATION_OPTIONS } from '../../../constants';
 import { usePageTitle } from '../../../hooks/use-page-title';
-
 import LoadingFallback from '../../../components/ui-base/loading-fallback';
 import { useDebounce } from '../../../hooks/use-debounce';
 import { ROUTE_PATHS } from '../../../routes/route-path';
 import { useNavigate } from 'react-router-dom';
 import BaseButton from '../../../components/ui-base/base-button';
-import MenuItemRow from '../../../components/ui-base/table/rows/menuItem-table-row';
 import { useDeleteOrder, useGetOrderList, useMarkOrderPaid } from '../../../services/orders-service';
 import OrderListRow from '../../../components/ui-base/table/rows/orders-table-row';
 
